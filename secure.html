@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Page</title>
+</head>
+<body>
+  <h2>Search</h2>
+  <form method="GET">
+    <input name="q" placeholder="Search">
+    <button>Go</button>
+  </form>
+
+  <p id="result"></p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q') || '';
+    document.getElementById('result').innerText = q;
+  </script>
+</body>
+</html>
